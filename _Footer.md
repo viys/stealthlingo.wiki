@@ -1,0 +1,1 @@
+Documentation for StealthLingo v0.1.2 · [Repository](https://github.com/viys/stealthlingo) · [Releases](https://github.com/viys/stealthlingo/releases) · [Issues](https://github.com/viys/stealthlingo/issues) · MIT license · Dictionary data from Wiktionary, CC BY-SA 4.0
