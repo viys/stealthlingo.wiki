@@ -114,7 +114,7 @@ stealthlingo export words.csv
 stealthlingo import words.csv
 ```
 
-See [Data and Backups](Data-and-Backups).
+The same actions are available in the full-screen app: Settings (`c`) → `e` / `i`. See [Data and Backups](Data-and-Backups).
 
 ## mcp
 

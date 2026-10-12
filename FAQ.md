@@ -35,10 +35,16 @@ Yes, at long intervals (three weeks or more), so you keep them.
 `review` only shows due words, as flashcards. `study` also brings in new words (up to `daily_new_limit` per day) and supports every mode.
 
 **Can I import a word list?**
-Yes, a CSV file with a `word` column, and optionally `note`: `stealthlingo import words.csv`. See [Data and Backups](Data-and-Backups#csv-word-lists).
+Yes. CLI: `stealthlingo import words.csv` (a `word` column, optional `note`). Or in the full-screen app: Settings → `i`. See [Data and Backups](Data-and-Backups#csv-word-lists).
+
+**Import says the file was not found.**
+Relative paths are resolved from the directory where you started StealthLingo, not from the data directory. Use an absolute path, or `cd` to the folder that contains the file first.
+
+**How do I quit?**
+Only **Ctrl+C** quits the full-screen app. `q` always means “go back”, never exit.
 
 **Can I sync between computers?**
-There is no built-in sync. Export a JSON backup and import it on the other computer; importing merges and keeps the most recent progress.
+There is no built-in sync. Export a JSON backup and import it on the other computer (CLI or Settings → `e` / `i`); importing merges and keeps the most recent progress.
 
 **Can several programs use it at the same time?**
 Yes. The full-screen app, commands in another terminal and MCP servers can share the same database.

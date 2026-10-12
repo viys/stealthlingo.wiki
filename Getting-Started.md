@@ -27,17 +27,25 @@ This opens the full-screen app. The home screen shows today's goal, what is due 
 | Key | Action |
 |---|---|
 | `r` | Review due words |
-| `s` | Study with flashcards |
-| `p` | Spelling practice |
-| `m` | Missing letters |
-| `l` | Listening practice |
-| `x` | Mixed practice |
-| `e` | Retry mistakes |
+| `a` | Open the practice submenu |
 | `/` | Look up a word |
 | `w` | Word list |
 | `t` | Stats |
 | `c` | Settings |
-| `q` | Quit |
+
+Practice submenu (`a`, or these keys straight from home):
+
+| Key | Action |
+|---|---|
+| `s` | Flashcards |
+| `p` | Spelling |
+| `m` | Missing letters |
+| `i` | Listening |
+| `x` | Mixed practice |
+| `e` | Retry mistakes |
+| `h` / `Backspace` | Back to home |
+
+`↑`/`↓` (or `k`/`j`) move, and `Enter` or `l` confirms. Only **Ctrl+C** quits the app; `q` never closes it (it only goes back from other screens).
 
 Press **Esc** at any time to hide the app and show the shell you started from. Press Esc again to come back.
 
@@ -59,4 +67,5 @@ stealthlingo review --minutes 3
 
 - [Study Modes](Study-Modes): what each mode asks and how answers are graded
 - [Full-Screen Interface](Full-Screen-Interface): every key
+- [Data and Backups](Data-and-Backups): export and import from Settings or the CLI
 - [AI Agents (MCP)](AI-Agents-MCP): let your coding agent save words for you

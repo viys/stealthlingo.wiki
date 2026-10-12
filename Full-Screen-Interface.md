@@ -5,27 +5,28 @@ In a terminal, `stealthlingo`, `stealthlingo study` and `stealthlingo review` op
 | Key | Action |
 |---|---|
 | `Esc` | Boss key: hide everything and show the shell you started from. Press Esc again to come back. The session clock pauses while hidden. |
-| `Ctrl+C` | End the current session, cancel a filter or note, or otherwise quit |
+| `Ctrl+C` | Quits the app, **except** while you are typing: then it ends a study session, or cancels a lookup / filter / note / settings value / import-export path |
 | `↑` `↓` / `k` `j` | Move; lists and long pages scroll with the same keys |
-| `q` | Go back (or quit from the home screen) |
+| `q` | Go back to the previous screen. **Never** quits the app (only Ctrl+C does) |
+| `Enter` / `l` | Confirm the highlighted item (while typing a word, note or filter, `l` is a letter) |
 
 ![Esc hides the app and shows the shell; Esc again brings it back](https://raw.githubusercontent.com/viys/stealthlingo/master/docs/images/boss-key.webp)
 
 ## Home screen
 
-The top box shows today's goal progress, words due now, new words available today, today's answers and the next review time. The menu keys are listed in [Getting Started](Getting-Started#3-practise). `Enter` opens the highlighted item, and `c` next to the goal opens the settings.
+The top box shows today's goal progress, words due now, new words available today, today's answers and the next review time. The menu keys are listed in [Getting Started](Getting-Started#3-practise). `Enter` or `l` opens the highlighted item; `c` next to the goal opens Settings. Practice modes live under `a` and also work as shortcuts from home (`s`, `p`, `m`, `i`, `x`, `e`).
 
 ## Flashcards
 
 | Key | Action |
 |---|---|
-| `Space` / `Enter` | Reveal the meaning |
+| `Space` / `l` / `Enter` | Reveal the meaning |
 | `1` `2` `3` `4` | Rate: Again, Hard, Good, Easy |
 | `a` | Play the pronunciation |
 | `s` | Skip without recording an answer |
 | `q` | End the session |
 
-No Enter is needed after a rating.
+No Enter is needed after a rating. On the session results screen, only `Enter` or `l` goes home; `q` and `Space` do nothing there (so a held key cannot skip the summary).
 
 ![A flashcard with its meaning revealed, waiting for a rating](https://raw.githubusercontent.com/viys/stealthlingo/master/docs/images/flashcard.png)
 
@@ -38,6 +39,7 @@ No Enter is needed after a rating.
 | `Ctrl+N` | Skip without recording an answer |
 | `Enter` on an empty line | Replay the recording (listening) |
 | `Ctrl+R` | Play the other accent (listening) |
+| `Ctrl+C` | End the session (finished answers are already saved) |
 
 A wrong answer shows which letters were extra or missing. Missing-letter questions show the word with some letters blanked out (`e _ h e _ e r _ l`); type the whole word.
 
@@ -68,10 +70,10 @@ A wrong answer shows which letters were extra or missing. Missing-letter questio
 | `s` | Cycle the status filter: new, learning, review, mastered, all |
 | `p` | Cycle the part-of-speech filter (most common first) |
 | `u` | Toggle "due now only" |
-| `Enter` | Open the saved entry (works offline) |
+| `Enter` / `l` | Open the saved entry (works offline) |
 | `a` | Play the pronunciation |
 | `n` | Edit the personal note |
-| `d`, then `y` | Remove the word |
+| `d`, then `y` or `l` | Remove the word |
 | `PgUp` `PgDn`, `g` `G` | Jump through long lists |
 
 Words an AI agent added are marked `agent`, and the details under the selected word show the agent's reason. A word you remove here is never added back by an agent; see [AI Agents (MCP)](AI-Agents-MCP).
@@ -82,12 +84,24 @@ Words an AI agent added are marked `agent`, and the details under the selected w
 |---|---|
 | `←` `→` (or `-` `+`) | Change the selected value |
 | `PgUp` `PgDn` | Change it by 10 |
-| `Enter` | Type a number (or switch the accent) |
+| `Enter` / `l` | Type a number (or switch the accent) |
 | `r` | Restore the selected setting's default |
-| `R`, then `y` | Restore every setting |
+| `R`, then `y` or `l` | Restore every setting |
+| `e` | Export a `.json` backup or `.csv` word list |
+| `i` | Import a backup or word list |
 | `q` / `Backspace` | Back to the home screen |
 
 Each change is saved to `config.json` immediately. Typed values outside the allowed range are rejected. If the daily goal is higher than what can be practised today, the settings screen warns you but still saves it. See [Configuration](Configuration).
+
+### Import / export from Settings
+
+`e` and `i` open a path screen (same formats as the CLI). Relative paths are resolved against the process working directory (shown as **Relative to** on the screen). Prefer an absolute path if you are unsure.
+
+**Export:** `Tab` or `←`/`→` switches JSON ↔ CSV and updates the extension. The default path is `stealthlingo-YYYY-MM-DD.json` in the current directory. If the file already exists, confirm overwrite with `y` or `l`.
+
+**Import:** type a `.json` or `.csv` path and press `Enter`, then confirm. Missing files are reported before confirmation. JSON merges into your library; CSV looks up and saves each word (may use the network). `q` or Ctrl+C returns to Settings.
+
+Details and merge rules: [Data and Backups](Data-and-Backups).
 
 ## Stats
 

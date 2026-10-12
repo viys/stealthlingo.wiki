@@ -32,6 +32,10 @@
 
 **Esc takes a moment to respond.** Some terminals and multiplexers (tmux, screen) delay Esc to tell it apart from escape sequences. In tmux, `set -sg escape-time 10` makes it immediate.
 
+**`q` does not quit.** That is intentional: only Ctrl+C quits the full-screen app. `q` always means go back.
+
+**Import / export cannot find the file.** Relative paths use the directory where you started the program (shown as **Relative to** on the import/export screen), not the data directory. Use an absolute path, or export first with `e` so the file exists. See [Data and Backups](Data-and-Backups).
+
 ## Configuration
 
 **"config file ... is not valid".** `config.json` is not valid JSON, usually because of a hand edit. Fix the file, or delete it to go back to the defaults. `stealthlingo config` shows where it is.

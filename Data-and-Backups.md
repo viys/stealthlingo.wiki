@@ -29,6 +29,10 @@ It contains:
 
 The database upgrades itself through numbered migrations when a new version first opens it, keeping all progress. Older versions cannot open a database that a newer version has upgraded, so make a backup before trying a pre-release.
 
+## From the full-screen app
+
+On the settings screen (`c` on home), press **`e`** to export or **`i`** to import. Paths work the same as the CLI commands below. Relative paths are under the directory where you started StealthLingo (shown on the screen). See [Full-Screen Interface](Full-Screen-Interface#import--export-from-settings).
+
 ## JSON backup
 
 ```bash

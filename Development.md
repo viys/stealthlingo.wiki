@@ -66,7 +66,9 @@ $env:STEALTHLINGO_HOME = "$env:TEMP\sl-dev"; cargo run -- stats
 
 ## Documentation
 
-User-visible changes (commands, flags, keys, settings, defaults) go into `README.md`, and every translation in `docs/i18n/` is updated in the same change: Simplified and Traditional Chinese, Japanese, Korean, Spanish, Brazilian Portuguese, Russian and Vietnamese. Product plans and design decisions are in `Plan.md` (in Chinese). Update this wiki too when a page covers the change.
+- **This wiki** is the full user and contributor documentation. Update the relevant pages when behaviour changes (commands, keys, settings, defaults, MCP, backups).
+- **`README.md`** (and every file in `docs/i18n/`) stays short: what the tool is, how to install, a quick start, and a link here. Update those only when the install story or the one-paragraph pitch changes; keep all languages in sync in the same change.
+- Product plans and design decisions live in `Plan.md` (in Chinese).
 
 ## Commits and releases
 

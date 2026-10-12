@@ -58,12 +58,12 @@ Typed answers ignore case and surrounding whitespace. Apostrophes and hyphens co
 
 | Action | Full-screen | `--plain` |
 |---|---|---|
-| Reveal (flashcards) | `Space` / `Enter` | `Enter` |
+| Reveal (flashcards) | `Space` / `l` / `Enter` | `Enter` |
 | Rate | `1`–`4` | `1`–`4` then `Enter` |
 | Play audio | `a` | `a` |
 | Give up (typed modes) | `Tab` | `?` |
 | Skip | `s` (flashcards), `Ctrl+N` (typed) | `s` |
-| End the session | `q` / `Ctrl+C` | `q` / `Ctrl+C` |
+| End the session | `q`, or `Ctrl+C` while typing an answer | `q` / `Ctrl+C` |
 
 Skipping records nothing. Giving up is recorded as a wrong answer. A word answered wrong comes back once more at the end of the same session.
 

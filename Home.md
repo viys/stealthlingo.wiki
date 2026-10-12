@@ -7,7 +7,7 @@
 - **Interfaces:** a full-screen terminal interface, or line-by-line prompts with `--plain` and in pipes.
 - **AI agents:** an optional MCP server lets an agent such as Cursor or Claude add words you may not know while you read or code. StealthLingo itself never calls an AI model.
 
-This wiki documents version 0.1.2. English is the only supported language for now.
+This wiki documents version **0.1.4**. English is the only supported language for now.
 
 ## Start here
 
